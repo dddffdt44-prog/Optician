@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>V+R Optician Clinic</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;scroll-behavior:smooth}
+
+body{
+  background:linear-gradient(270deg,blue,red,green,pink);
+  background-size:800% 800%;
+  animation:bg 15s infinite;
+  color:white;
+}
+@keyframes bg{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+nav{
+  position:fixed;top:0;width:100%;
+  background:rgba(0,0,0,.6);
+  padding:10px;z-index:999;text-align:center
+}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold}
+nav a:hover{color:yellow}
+
+section{padding:90px 20px;text-align:center}
+
+.card{
+  background:rgba(0,0,0,.45);
+  max-width:1000px;margin:auto;
+  padding:30px;border-radius:15px;
+  animation:fade 1.5s
+}
+@keyframes fade{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.services,.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px
+}
+.box,img{
+  background:rgba(255,255,255,.2);
+  padding:20px;border-radius:12px;
+  transition:.4s
+}
+.box:hover,img:hover{transform:scale(1.1)}
+
+form input,form textarea{
+  width:100%;padding:12px;margin:8px 0;
+  border:none;border-radius:10px
+}
+button{
+  padding:14px 30px;
+  border:none;border-radius:30px;
+  background:yellow;color:black;
+  font-size:16px;cursor:pointer
+}
+button:hover{transform:scale(1.1)}
+
+.whatsapp{
+  position:fixed;bottom:20px;right:20px;
+  background:#25D366;color:white;
+  padding:15px 20px;border-radius:50px;
+  text-decoration:none;font-weight:bold;
+  animation:bounce 2s infinite
+}
+@keyframes bounce{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+}
+
+footer{background:rgba(0,0,0,.6);padding:20px}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#appointment">Appointment</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<div class="card">
+<h1>👓 V+R Optician Clinic</h1>
+<p>Complete Eye Care & Vision Solutions</p>
+</div>
+</section>
+
+<section id="about">
+<div class="card">
+<h2>About Us</h2>
+<p>
+<b>V+R Optician Clinic</b> offers professional eye testing,
+quality lenses and stylish frames.
+</p>
+<p>
+👤 Verendra Kumar<br>
+📍 Tilhapur Mod, Prayagraj
+</p>
+</div>
+</section>
+
+<section id="services">
+<div class="card">
+<h2>Our Services</h2>
+<div class="services">
+<div class="box">👁 Eye Checkup</div>
+<div class="box">👓 Power Glasses</div>
+<div class="box">🕶 Sunglasses</div>
+<div class="box">📐 Contact Lenses</div>
+<div class="box">🛠 Frame Repair</div>
+<div class="box">🧒 Kids Eye Care</div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="card">
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://picsum.photos/300/200?1">
+<img src="https://picsum.photos/300/200?2">
+<img src="https://picsum.photos/300/200?3">
+<img src="https://picsum.photos/300/200?4">
+</div>
+</div>
+</section>
+
+<section id="appointment">
+<div class="card">
+<h2>Book Appointment</h2>
+<form onsubmit="book();return false;">
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Mobile Number" required>
+<input type="date" required>
+<textarea placeholder="Message"></textarea>
+<button>Submit</button>
+</form>
+</div>
+</section>
+
+<section id="contact">
+<div class="card">
+<h2>Contact & Location</h2>
+<p>📞 8840729301</p><br>
+<button onclick="call()">Call Now</button>
+<br><br>
+<iframe
+src="https://www.google.com/maps?q=Prayagraj&output=embed"
+width="100%" height="250" style="border-radius:15px;border:0">
+</iframe>
+</div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/918840729301" target="_blank">
+💬 WhatsApp
+</a>
+
+<footer>
+<p>© 2025 V+R Optician Clinic | All Rights Reserved</p>
+</footer>
+
+<script>
+function call(){location.href="tel:8840729301";}
+function book(){alert("Appointment Request Submitted");}
+</script>
+
+</body>
+</html>
+<section id="gallery">
+  <div class="card">
+    <h2>Our Gallery</h2>
+    <p>Latest Spectacles & Frames Collection</p>
+    <br>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083" alt="Spectacles">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9" alt="Eyeglasses">
+      <img src="https://images.unsplash.com/photo-1509695507497-903c140c43b0" alt="Optical Frames">
+      <img src="https://images.unsplash.com/photo-1577801599718-f3e7d8cbbfd8" alt="Sunglasses">
+      <img src="https://images.unsplash.com/photo-1516575150278-77136aed6920" alt="Modern Glasses">
+      <img src="https://images.unsplash.com/photo-1542060748-10c28b62716c" alt="Stylish Frames">
+    </div>
+
+    <p style="margin-top:15px;">Quality Frames • Power Glasses • Sunglasses</p>
+  </div>
+</section>
+✅ Result क्या होगा?
